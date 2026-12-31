@@ -1,4 +1,6 @@
 TARGET := hello
-OBJS := main.o
+OFILES := main.o
+
+all: $(TARGET).self
 
 include $(PSL1GHT)/ppu_rules
