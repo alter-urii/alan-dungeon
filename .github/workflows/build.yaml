@@ -14,11 +14,12 @@ jobs:
 
     - name: Build hello
       run: |
-        docker run --rm \
-          -v ${{ github.workspace }}/ps3:/build \
-          -w /build \
-          ghcr.io/02900/ps3-toolchain-tiny3d \
-          make
+     docker run --rm \
+       -v ${{ github.workspace }}/ps3:/build \
+       -w /build \
+       ghcr.io/02900/ps3-toolchain-tiny3d \
+       bash -c "env | grep -i ps3; echo PSL1GHT=\$PSL1GHT; ls -la /build; make"
+
 
     - name: List output
       run: ls -la ps3/
