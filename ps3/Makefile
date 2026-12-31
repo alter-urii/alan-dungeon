@@ -1,7 +1,8 @@
 TARGET := hello
 OFILES := main.o
 
+all: $(TARGET).self
+
 include $(PSL1GHT)/ppu_rules
 
-LDFLAGS += -B$(PS3DEV)/ppu/bin
-LIBS += -lc
+LD := ppu-gcc
