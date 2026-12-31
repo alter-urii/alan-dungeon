@@ -1,6 +1,6 @@
 TARGET := hello
 OFILES := main.o
-LD := ppu-ld
+LD := $(PS3DEV)/ppu/bin/ppu-ld
 
 all: $(TARGET).self
 
