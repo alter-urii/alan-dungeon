@@ -12,10 +12,10 @@ jobs:
     - name: Checkout code
       uses: actions/checkout@v4
 
-    - name: Locate tiny3d files in image
+    - name: Inspect tiny3d texture API
       run: |
         docker run --rm ghcr.io/02900/ps3-toolchain-tiny3d \
-          sh -c "find /usr/local/ps3dev /opt / -maxdepth 4 -iname '*tiny3d*' 2>/dev/null" || true
+          sh -c "grep -i -E 'texture|dxt|upload|gcmTexture' /usr/local/ps3dev/portlibs/ppu/include/tiny3d.h | head -n 80"
 
     - name: Build hello
       run: |
