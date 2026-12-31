@@ -1,6 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include <sys/process.h>
+#include <ppu-lv2.h>
+#include <lv2/process.h>
 
 SYS_PROCESS_PARAM(1001, 0x10000)
 
