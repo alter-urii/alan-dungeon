@@ -1,0 +1,13 @@
+.idea
+.vscode
+.fusebox
+.babel-cache
+dist
+node_modules
+src/assets/dd
+src/assets/i18n/generated/data/*.js
+src/assets/i18n/generated/messages/*.json
+build/
+*.log
+Thumbs.db
+.DS_Store
