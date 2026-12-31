@@ -1,17 +1,16 @@
 #include <stdio.h>
 #include <tiny3d.h>
+#include <sysutil/sysutil.h>
 
 int main(int argc, char **argv)
 {
-    printf("before tiny3d_Init\n");
-    if (tiny3d_Init(1024 * 1024) < 0) {
-        printf("Error: tiny3d_Init failed\n");
-        return 1;
-    }
-    printf("after tiny3d_Init\n");
+    printf("starting tiny3d\n");
+    tiny3d_Init(1024 * 1024);
 
     while (1) {
-        tiny3d_Clear(0xff000000, TINY3D_CLEAR_ALL);
+        sysUtilCheckCallback();
+
+        tiny3d_Clear(0x00000000);
 
         tiny3d_SetPolygon(TINY3D_QUADS);
         tiny3d_VertexPos(200, 150, 0);
