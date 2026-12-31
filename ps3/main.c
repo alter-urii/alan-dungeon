@@ -10,7 +10,7 @@ int main(int argc, char **argv)
     while (1) {
         sysUtilCheckCallback();
 
-        tiny3d_Clear(0x00000000);
+        tiny3d_Clear(0x00000000, TINY3D_CLEAR_ALL);
 
         tiny3d_SetPolygon(TINY3D_QUADS);
         tiny3d_VertexPos(200, 150, 0);
